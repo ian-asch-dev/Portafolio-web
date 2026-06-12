@@ -1,3 +1,13 @@
+:root{
+    --primary-color: #123a68;
+    --secondary-color: #414756;
+    --complementary-color: #a5abbd;
+}
+
+#logo-container{
+    background-color: var(--secondary-color);
+}
+
 body{
-    background-color: blue;
+    background-color: var(--complementary-color);
 }
